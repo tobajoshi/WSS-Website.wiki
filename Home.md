@@ -1,1 +1,1 @@
-Dies ist der Prototyp der neuen Website des Hobby Vereins WestsideSoccers. Die Website soll über Trainingsorte und -zeiten informieren, Zusammenfassungen von Spielen und Events beherbergen und einen leichten Zugang zu Anträgen leifern.
+Dies ist der Prototyp der neuen Website des Hobby Vereins WestsideSoccers. Die Website soll über Trainingsorte und -zeiten informieren, Zusammenfassungen von Spielen und Events beherbergen und einen leichten Zugang zu Anträgen liefern.
